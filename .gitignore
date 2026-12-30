@@ -5,3 +5,10 @@ __pycache__/
 .env
 *.pyc
 
+# Local dataset and experimental files
+Soil Macro Nutrient Dataset for Fertilizer Combina/
+Untitled.ipynb
+F2_Cross_Validation_Results.csv
+F2_Model_Comparison.png
+SoilSense_F2_Experimental_Model.pkl
+fertility_model.pkl
